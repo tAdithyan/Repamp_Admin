@@ -12,7 +12,7 @@ import {
     Users,
 } from "lucide-react";
 import api from "../../api/axiosInstance";
-import "./UserManagement.css";
+import "./Usermanagement.css";
 
 const UserManagement = () => {
     const [users, setUsers] = useState([]);
